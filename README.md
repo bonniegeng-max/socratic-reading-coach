@@ -1,5 +1,8 @@
 # 📚 socratic-reading-coach · AI 伴读 · 苏格拉底式阅读教练
 
+> 想「先建全局认知再钻细节」地读完一本书？socratic-reading-coach 是一个本地 Web 应用，搜书自动生成思维导图，与苏格拉底式 AI 教练进行 5 轮递进对话，一键导出带出处的读书笔记。用法：搜一本书开始。
+
+
 本地运行的 Web 应用：把微信读书的结构化整书数据（目录 + 简介 + 热门划线 + **你的个人划线/想法**）与大模型结合，提供 **"先建全局认知 → 再钻细节 → 对话内化 → 沉淀输出"** 的深读体验。
 
 > 搜一本书 → 自动生成全书思维导图 → 勾选热门划线或自己的划线 → 与苏格拉底式 AI 教练进行 5 轮递进对话（流式回复）→ 一键生成读书小结 → 导出带出处的 Markdown 笔记。
@@ -91,3 +94,7 @@ socratic-reading-coach/
 
 - GitHub：[bonniegeng-max/socratic-reading-coach](https://github.com/bonniegeng-max/socratic-reading-coach)
 - ClawHub：[socratic-reading-coach](https://clawhub.ai/bonniegeng-max/skills/socratic-reading-coach)
+
+---
+
+巴扎嘿（AI 实操分享）· 博客：bonnieai.me · 更多 skill：ClawHub @bonniegeng-max
